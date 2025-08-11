@@ -32,8 +32,8 @@ Tran Dieu Trang's Porfolio
 
 <div align="center">
 
-<a href="https://github.com/Chann2512/dtrang2512.github.io/Bank-Churn-Analysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chann2512&repo=Bank-Churn-Analysis&title_color=ff007f&text_color=ffffff&bg_color=1a1b27" />
+<a href="https://github.com/Chann2512/Bank-churn-Analyst">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chann2512&repo=Bank-churn-Analyst&title_color=ff007f&text_color=ffffff&bg_color=1a1b27" />
 </a>
 
 ---

@@ -30,6 +30,12 @@ Tran Dieu Trang's Porfolio
 
 [![COURSERA - Google Data Analytics](https://img.shields.io/badge/Coursera-Google%20Data%20Analytics-orange)](https://www.coursera.org/account/accomplishments/professional-cert/certificate/5XQDGZ5653XY)
 
+<div align="center">
+
+<a href="https://github.com/Chann2512/dtrang2512.github.io/Bank-Churn-Analysis">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chann2512&repo=Bank-Churn-Analysis&title_color=ff007f&text_color=ffffff&bg_color=1a1b27" />
+</a>
+
 ---
 [![](https://visitcount.itsvg.in/api?id=chann2512&icon=0&color=0)](https://visitcount.itsvg.in)
 

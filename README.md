@@ -36,6 +36,10 @@ Tran Dieu Trang's Porfolio
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chann2512&repo=Bank-churn-Analyst&title_color=ff007f&text_color=ffffff&bg_color=1a1b27" />
 </a>
 
+
+<a href="https://github.com/Chann2512/DCA-investment-simulator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chann2512&repo=DCA-investment-simulator&title_color=ff007f&text_color=ffffff&bg_color=1a1b27" />
+</a>
 ---
 [![](https://visitcount.itsvg.in/api?id=chann2512&icon=0&color=0)](https://visitcount.itsvg.in)
 
